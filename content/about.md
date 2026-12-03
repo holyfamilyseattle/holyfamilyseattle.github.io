@@ -12,3 +12,8 @@ The Syro-Malabar church is one of the 22 Oriental Catholic Churches. The Major A
 On October 15, 2020, His Excellency Mar Jacob Angadiath, the head of  Syro Malabar diocese of Chicago, appointed Rev. Fr. Mathews Munjanath as Mission Director. He served until May 2022. Starting May 2022, Fr. James Joseph was appointed as the Priest In Charge of the community. Fr. Feby Pulikan served as temporary Mission Director from Jun 2024 to Aug 2024. Fr. Raphael Ambadan was appointed as Mission Director from Aug 2024.
 
 ---
+### History
+
+<div class="container-iframe">
+    <iframe class="responsive-iframe" allowfullscreen="allowfullscreen" scrolling="no" src="https://heyzine.com/flip-book/2739a4796c.html" style="border: 1px solid lightgray; width: 100%; "></iframe>
+</div>
