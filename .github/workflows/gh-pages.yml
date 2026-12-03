@@ -22,10 +22,12 @@ jobs:
           extended: true
 
       - name: Install Dart Sass
-        run: sudo snap install dart-sass
+        run: npm install -g sass
 
       - name: Verify Dart Sass
-        run: sass --version
+        run: |
+          which sass
+          sass --version
 
       - name: Build
         run: hugo --minify
