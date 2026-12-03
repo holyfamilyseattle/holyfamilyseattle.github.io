@@ -21,6 +21,12 @@ jobs:
           hugo-version: 'latest'
           extended: true
 
+      - name: Install Dart Sass
+        run: sudo snap install dart-sass
+
+      - name: Verify Dart Sass
+        run: sass --version
+
       - name: Build
         run: hugo --minify
 
